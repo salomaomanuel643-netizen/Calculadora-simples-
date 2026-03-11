@@ -1,2 +1,2 @@
 # Calculadora-simples-
-Calculadora simples HTML, CSS, e JavaScript.
+Calculadora simples feita em HTML, CSS, e JavaScript.
